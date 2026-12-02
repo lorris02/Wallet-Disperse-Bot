@@ -1,0 +1,16 @@
+[Unit]
+Description=WalletDisperse Telegram bot
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=simple
+WorkingDirectory=/home/lorris/walletdisperse
+EnvironmentFile=/home/lorris/walletdisperse/.env
+ExecStart=/usr/bin/node /home/lorris/walletdisperse/bot.js
+Restart=on-failure
+RestartPreventExitStatus=75
+RestartSec=5
+
+[Install]
+WantedBy=default.target

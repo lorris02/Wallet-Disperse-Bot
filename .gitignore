@@ -1,0 +1,9 @@
+.env
+node_modules/
+*.log
+wallets.csv
+data/
+*.bak
+*.bak2
+.env.save
+.claude/
