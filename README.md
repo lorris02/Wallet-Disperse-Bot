@@ -1,6 +1,8 @@
-# walletdisperse
+# Wallet Disperse Bot
 
-Multi-chain Telegram bot for bulk token and NFT distribution. Supports native tokens, ERC-20s, and NFT batch transfers across EVM chains (Ethereum, Base, BSC, Polygon, Arbitrum, Optimism, Avalanche, Fantom, Monad) and Solana.
+Sending tokens or NFTs to hundreds of wallets one by one takes forever and costs a lot in gas. This Telegram bot does it in one command, across EVM chains (Ethereum, Base, BSC, Polygon, Arbitrum, Optimism, Avalanche, Fantom, Monad) and Solana.
+
+> Always try a dry run first, and never share your `.env` or wallet keys.
 
 ## Features
 - Bulk disperse ETH/tokens to hundreds of wallets in one command
@@ -24,3 +26,11 @@ cp .env.example .env
 npm install
 node bot.js
 ```
+
+## License
+
+MIT, see [LICENSE](LICENSE).
+
+---
+
+[GitHub](https://github.com/lorris02) • [Portfolio](https://jonathanilori.com/) • [Email](mailto:ilorijonathan947@gmail.com)
